@@ -22,3 +22,9 @@
     font-family: font-m;
     src: url(./woff/IRANSansX-Medium.woff);
 }
+
+
+@font-face {
+    font-family: font-parvaze;
+    src: url(./W_parvaz.TTF);
+}
