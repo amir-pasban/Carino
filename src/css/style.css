@@ -26,6 +26,9 @@ ul {
     --second-color: #C69C6D;
 }
 
+/* imports */
+@import url("lenis/dist/lenis.css");
+
 
 body {
     background-color: transparent;
@@ -75,17 +78,18 @@ header {
     display: flex;
     align-items: center;
     justify-content: space-between;
+    gap: 10px;
     /* background-color: transparent; */
 }
 
 
 /* Logo */
 .logo {
-    width: 15%;
+    width: 28%;
     height: 100%;
     display: flex;
     align-items: center;
-    justify-content: center;
+    justify-content: right;
     /* background-color: aqua; */
 }
 
@@ -125,7 +129,7 @@ header {
     font-size: 1rem;
     color: var(--text-on-dark);
     font-family: font-m;
-    padding: 25px 10px;
+    padding: 18px 10px;
     transition: all .6s ease-in-out;
     overflow: hidden;
     position: relative;
@@ -139,7 +143,7 @@ header {
     height: 3px;
     border-radius: 20px;
     background-color: #C69C6D;
-    bottom: 13px;
+    bottom: 10px;
     transition: all .8s ease-in-out;
 }
 
@@ -160,7 +164,8 @@ header {
     height: 100%;
     display: flex;
     align-items: center;
-    justify-content: center;
+    justify-content: left;
+    padding-left: 30px;
     /* background-color: aqua; */
 }
 
@@ -171,10 +176,11 @@ header {
     display: flex;
     align-items: center;
     justify-content: center;
-    border: 1px solid var(--text-on-dark);
+    border: 1px solid var(--second-color);
     border-radius: 25px;
     background-color: rgba(255, 255, 255, 0.042);
     overflow: hidden;
+    cursor: pointer;
 }
 
 .nav-btn>button {
@@ -189,35 +195,65 @@ header {
     /* background-color: #192941; */
 }
 
-.nav-btn>button::after{
+.nav-btn>button::after {
     content: "";
     position: absolute;
     right: 0;
     top: 0;
     width: 1px;
     height: 100%;
-    background-color: var(--text-on-dark);
+    background-color: var(--second-color);
     z-index: 0;
 }
 
 .nav-btn>button i {
     font-size: 1rem;
+    color: var(--text-on-dark);
 }
 
 .search-container {
     width: 200px;
     height: 100%;
-    position: relative;
     display: flex;
     align-items: center;
-    justify-content: right;
+    justify-content: space-between;
+    /* background-color: #C69C6D; */
+    border: none;
+    overflow: hidden;
+}
+
+.search-container>i {
+    width: 35px;
+    height: 55%;
+    color: whitesmoke;
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    border-radius: 25px;
 }
 
 #search {
-    width: 100%;
+    width: 200px;
     height: 100%;
     background-color: transparent;
     border: none;
+    background-color: transparent;
+    padding-right: 33px;
+    color: var(--text-on-dark);
+    font-size: 1rem;
+    font-family: font-l;
+    cursor: pointer;
+}
+
+#search[type="search"]::-webkit-search-cancel-button {
+    display: none;
+    -webkit-appearance: none;
+}
+
+#search:focus {
+    outline: none;
 }
 
 .search-container>i {

@@ -1,0 +1,24 @@
+{
+  "name": "karino",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/amir-pasban/Carino.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/amir-pasban/Carino/issues"
+  },
+  "homepage": "https://github.com/amir-pasban/Carino#readme",
+  "dependencies": {
+    "lenis": "^1.3.27"
+  }
+}
