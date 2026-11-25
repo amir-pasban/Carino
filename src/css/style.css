@@ -83,7 +83,7 @@ header {
 /* nav top */
 .nav-top {
     width: 100%;
-    height: max-content;
+    height: 100%;
     grid-column: 1 span;
     display: flex;
     align-items: center;
@@ -166,7 +166,7 @@ header {
 
 /* left header */
 .nav-btn {
-    width: 30%;
+    width: 20%;
     height: 100%;
     display: flex;
     align-items: center;
@@ -177,19 +177,23 @@ header {
 }
 
 .nav-btn>button {
-    width: 120px;
-    height: 100%;
+    width: 130px;
+    height: 69%;
     background-color: transparent;
     color: var(--text-on-dark);
     font-family: font-m;
     cursor: pointer;
-    border: none;
+    border: 1px solid white;
+    border-radius: 18px;
     position: relative;
-    background-color: #192941;
+    background-color: transparent;
+    padding: 5px 10px;
+    font-size: .9rem;
+    text-align: center;
 }
 
 .nav-btn>button i {
-    font-size: 1rem;
+    font-size: 1.2rem;
     color: var(--text-on-dark);
 }
 
@@ -201,7 +205,7 @@ header {
     display: flex;
     align-items: center;
     justify-content: right;
-    background-color: #C69C6D;
+    background-color: darkviolet;
 }
 
 
