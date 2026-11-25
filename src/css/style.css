@@ -60,7 +60,7 @@ header {
     top: 0;
     right: 0;
     width: 100%;
-    height: max-content;
+    height: 120px;
     z-index: 1000;
 
     background: rgba(25, 41, 65, 0.58);
@@ -94,12 +94,12 @@ header {
 
 /* Logo */
 .logo {
-    width: max-content;
+    width: 25%;
     height: 100%;
     display: flex;
     align-items: center;
-    justify-content: right;
-    background-color: aqua;
+    justify-content: center;
+    /* background-color: aqua; */
 }
 
 .logo>a {
@@ -108,17 +108,15 @@ header {
 }
 
 .logo>a>img {
-    height: 65px;
-    width: 200px;
+    height: 60px;
+    width: auto;
     object-fit: contain;
 }
 
 
-
-
 /* search bar */
 .search-container {
-    width: 100%;
+    width: 60%;
     height: 100%;
     display: flex;
     align-items: center;
@@ -168,16 +166,12 @@ header {
 
 /* left header */
 .nav-btn {
-    width: 100%;
+    width: 30%;
     height: 100%;
     display: flex;
     align-items: center;
     justify-content: center;
-    border: 1px solid var(--second-color);
-    border-radius: 25px;
     background-color: rgba(255, 255, 255, 0.042);
-    overflow: hidden;
-    padding-left: 30px;
     cursor: pointer;
     background-color: blue;
 }
@@ -191,7 +185,7 @@ header {
     cursor: pointer;
     border: none;
     position: relative;
-    /* background-color: #192941; */
+    background-color: #192941;
 }
 
 .nav-btn>button i {
@@ -279,7 +273,7 @@ main {
     position: relative;
     width: 100%;
     min-height: 700px;
-    height: 100vh;
+    height: calc(100vh - 130px);
     max-height: 950px;
 
     background-image:
